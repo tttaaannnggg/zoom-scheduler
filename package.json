@@ -1,0 +1,34 @@
+{
+  "name": "zoom-admin-scheduler",
+  "version": "1.0.0",
+  "description": "Zoom meeting scheduler using Server-to-Server OAuth",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node src/scripts/test.js",
+    "cli": "node src/cli.js",
+    "users": "node src/cli.js users",
+    "meetings": "node src/cli.js meetings",
+    "debug": "node src/scripts/debug.js",
+    "bulk": "node src/scripts/bulkScheduler.js",
+    "duplicate-room": "node src/scripts/duplicateRoomConfig.js",
+    "visualize": "node src/scripts/visualizeConfig.js",
+    "manage-meetings": "node src/scripts/manageMeetings.js",
+    "check-scopes": "node src/scripts/checkScopes.js",
+    "show-links": "node src/scripts/showMeetingLinks.js",
+    "show-links-brief": "node src/scripts/showMeetingLinks.js --abbreviated",
+    "delete-all-meetings": "node src/scripts/deleteAllResultMeetings.js",
+    "create-all-rooms": "node src/scripts/createAllRoomConfigs.js",
+    "mass-deploy": "node src/scripts/massDeployConfigs.js",
+    "mass-ops": "node src/scripts/massOperations.js",
+    "preview": "node src/scripts/previewSchedule.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  },
+  "keywords": ["zoom", "oauth", "scheduler", "meetings"],
+  "author": "",
+  "license": "ISC"
+}

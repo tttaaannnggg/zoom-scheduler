@@ -1,0 +1,20 @@
+Day 1:
+  - 7:00-8:00: Opening Plenary (开幕式)
+  - 9:30-10:30: Large Study Group 1 (LSG) (大型学习团体 1)
+
+  Day 2:
+  - 7:00-8:00: Social Dreaming Matrix 1 (SDM) (社会梦场 1)
+  - 8:15-9:15: Large Study Group 2 (LSG) (大型学习团体 2)
+  - 11:00-12:00: Institutional Event Opening (机构活动开幕式)
+
+  Day 3:
+  - 7:00-8:00: Social Dreaming Matrix 2 (SDM) (社会梦场 2)
+
+  Day 4:
+  - 7:00-8:00: Social Dreaming Matrix 3 (SDM) (社会梦场 3)
+  - 8:15-9:15: Institutional Event Closing (机构活动闭幕式)
+  - 9:30-10:30: Large Study Group 3 (LSG) (大型学习团体 3)
+
+  Day 5:
+  - 7:00-8:00: Large Study Group 4 (LSG) (大型学习团体 4) [Note: Same time slot]
+  - 9:30-10:30: Closing Plenary (闭幕式)
